@@ -1,0 +1,9 @@
+pytest==7.4.3
+pytest-cov==4.1.0
+black==23.12.1
+flake8==6.1.0
+flake8-docstrings==1.7.0
+cryptography==41.0.7
+mypy==1.7.1
+python-dotenv==1.0.0
+pydantic==2.5.2
